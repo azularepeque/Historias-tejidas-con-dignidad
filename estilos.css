@@ -1,0 +1,18 @@
+body {background-color:#FFD580; color:#333; font-family:Verdana,sans-serif; margin:0; padding:0;}
+h1,h2,h3{font-family:"Arial Black",sans-serif; color:#222; margin-bottom:10px;}
+header{text-align:center; padding:30px 20px; background-color:#FFA500;}
+header p{font-size:1.2em; margin-top:5px;}
+#carrito{background-color:#28a745; color:#fff; padding:8px 12px; border-radius:5px; display:inline-block; margin-bottom:10px; font-weight:bold;}
+nav ul{list-style:none; padding:0; display:flex; justify-content:center; gap:15px;}
+nav ul li a{text-decoration:none; color:#fff; font-weight:bold; padding:5px 10px;}
+nav ul li a:hover{background-color:#FF8C00; border-radius:5px;}
+.banner{position:relative; width:250px; margin:0 auto 20px auto;}
+.banner-img{display:none; width:100%; border-radius:10px;}
+.banner-img.active{display:block;}
+#productos{display:flex; flex-wrap:wrap; justify-content:center; padding:20px; gap:20px;}
+.producto{background:#fff; padding:15px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.2); width:250px; text-align:center;}
+.producto button{background-color:#28a745; color:#fff; border:none; padding:10px 15px; margin-top:10px; cursor:pointer; border-radius:5px;}
+.producto button:hover{background-color:#218838;}
+section{padding:40px 20px; max-width:1000px; margin:0 auto;}
+form{display:flex; flex-direction:column; gap:10px; max-width:500px; margin:0 auto;}
+input,textarea{padding:10px; border-radius:5px; border:1px solid #ccc; font-size:1
